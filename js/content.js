@@ -244,7 +244,7 @@ window.SITE = {
         {
           id: "bystage",
           title: "ByStage (바이스테이지)",
-          context: "Performance booking & payment platform · Passed Stage 2, working toward Stage 3",
+          context: "Performance booking & payment platform · Gold Prize (1st Place), 6th Cohort",
           summary:
             "ByStage is a performance platform that connects organizers, performers and audiences around a single performance. At its core is the booking transaction: organizers find and book guest performers, and every step is recorded, from confirming terms to paying the performance fee. Through these bookings, performers build a verified career record, and finished performances open to audiences.",
           role: [
@@ -572,6 +572,11 @@ window.SITE = {
         {
           label: "Awards & Honors",
           entries: [
+            {
+              heading: "Gold Prize (1st Place), KAIST App Startup Program, 6th Cohort",
+              sub: "ByStage · Team K² (Team Leader)",
+              period: "2026",
+            },
             { heading: "1st Prize, Music Education Newspaper Competition", period: "2019" },
             { heading: "1st Prize, Korean Music Association Competition", period: "2019" },
             { heading: "2nd Prize, National University Wind Orchestra Brass Competition", period: "2019" },
@@ -586,7 +591,7 @@ window.SITE = {
               heading: "KAIST App Startup Program, 6th Cohort",
               sub: "Team Leader, Team K² — ByStage",
               period: "2026 – Present",
-              items: ["Performance booking & payment platform · Passed Stage 2, working toward Stage 3"],
+              items: ["Performance booking & payment platform"],
             },
             { heading: "2026 PIN UP Concept Design Awards", sub: "Participant", period: "2026" },
           ],
